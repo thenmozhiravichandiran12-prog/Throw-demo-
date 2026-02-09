@@ -1,0 +1,17 @@
+class ThrowDemo {
+
+    public static void main(String[] args) {
+
+        try {
+            int marks = 30;
+
+            if (marks < 40) {
+                throw new ArithmeticException("Fail");
+            }
+
+            System.out.println("Pass");
+        } catch (ArithmeticException e) {
+            System.out.println(e.getMessage());
+        }
+    }
+}
